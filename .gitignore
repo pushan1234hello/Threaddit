@@ -1,0 +1,22 @@
+# Java / Maven
+target/
+bin/
+*.class
+
+# Runtime database and SQLite sidecar files
+chat_app.db
+chat_app.db-shm
+chat_app.db-wal
+*.db
+
+# Native installers / build outputs
+dist/
+*.exe
+*.msi
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+package-input/

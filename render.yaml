@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: multithreaded-chatapp-server
+    runtime: docker
+    plan: starter
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    disk:
+      name: chatapp-sqlite-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: CHAT_DB_PATH
+        value: /var/data/chat_app.db
